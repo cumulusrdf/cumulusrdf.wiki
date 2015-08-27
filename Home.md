@@ -1,3 +1,6 @@
+<img src="https://cloud.githubusercontent.com/assets/7569632/9528013/c54e198e-4cf2-11e5-864a-eb1f92433ee4.png" width="120" height="120"/>
+<img src="https://cloud.githubusercontent.com/assets/7569632/9528225/cbd9ae52-4cf3-11e5-9993-bf8c56dff5e1.png" width="500" height="120"/>    
+
 **CumulusRDF** (see Wikipedia[1] for details on "Cumulus") is an RDF store on a cloud-based architecture. CumulusRDF provides a REST-based API with CRUD operations to manage RDF data. The current version uses Apache Cassandra as storage backend.    
 
 To use CumulusRDF for your project, see the [GettingStarted](GettingStarted) wiki page!    
@@ -67,8 +70,10 @@ author={Cudré-Mauroux, Philippe and Enchev, Iliya and Fundatureanu, Sever and G
 pages={310-325}
 }
 ```
-## Acknowledgements     
-CumulusRDF was supported by the German Federal Ministry of Economics and Technology in the iZEUS project. The CumulusRDF logo was kindly provided by <a href="https://github.com/danieleliberti" target="_new">Daniele Liberti</a>. 
+## Acknowledgements       
+CumulusRDF was supported by the German Federal Ministry of Economics and Technology in the iZEUS project.    
+The CumulusRDF logo was kindly provided by <a href="https://github.com/danieleliberti" target="_new">Daniele Liberti</a>.      
+
 -------------------------
 [1] http://en.wikipedia.org/wiki/Cumulus   
 [2] http://cassandra.apache.org   
