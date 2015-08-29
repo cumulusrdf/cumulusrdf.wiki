@@ -3,14 +3,14 @@
 Each message produced by CumulusRDF has the following format :
 
 ```
-<pre><DATE><PRIORITY><MESSAGE-ID> : <MESSAGE></pre>
+<DATE><PRIORITY><MESSAGE-ID> : <MESSAGE>
 ```
 
 Where :
 
   * _DATE_ is the date and time at which the message was added;
   * _PRIORITY_  is the priority level. Could be one of the following : DEBUG, WARN, INFO, ERROR, FATAL;
-  * _MESSAGE-ID_ if : is the message identifier. Each message has a unique id. It has the following format &lt;pre>&lt;CRDF-XXXXX>&lt;/pre>;
+  * _MESSAGE-ID_ if : is the message identifier. Each message has a unique id. It has the following format &lt;CRDF-XXXXX>
   * _MESSAGE_ is the log message.
 
 For example
