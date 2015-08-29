@@ -1,5 +1,3 @@
-# CumulusRDF Message Catalog
-
 Each message produced by CumulusRDF has the following format :
 
 ```
