@@ -19,7 +19,7 @@ For example
 2014-01-15 17:05:42,105 INFO  <CRDF-00011> : CUMULUS-RDF open for e-business.
 ```
 
-## Informational Messages (INFO and DEBUG levels)
+## Informational Messages (INFO / DEBUG)
 
 | **ID** | **Message** | **Description** |
 |:-------|:------------|:----------------|
@@ -58,7 +58,7 @@ For example
 | CRDF-00068 | Completed sampling: iterated over %s triples. |
 | CRDF-00069 | Schema: %s  | Schema is printed out (debug message) |
 
-### Error and Warning messages
+### Error / Warning messages
 
 #### CRDF-00006
   * **Message**: Missing one or more required configuration attributes (list of attributes)
