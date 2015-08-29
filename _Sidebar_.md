@@ -13,7 +13,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[7.1.2 Coding Conventions](CodingConventions)       
 &nbsp;&nbsp;[7.2 Data Model](DataModel)    
 &nbsp;&nbsp;[7.3 Continuous Integration](ContinuousIntegration)       
-[8. Supporto]      
+[8. Support](Support)      
 
        
      
