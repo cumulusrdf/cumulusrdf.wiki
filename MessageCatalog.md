@@ -3,7 +3,7 @@
 Each message produced by CumulusRDF has the following format :
 
 ```
-&lt;pre>&lt;DATE> &lt;PRIORITY> &lt;MESSAGE-ID> : &lt;MESSAGE>&lt;/pre>
+<pre><DATE><PRIORITY><MESSAGE-ID> : <MESSAGE></pre>
 ```
 
 Where :
@@ -16,7 +16,7 @@ Where :
 For example
 
 ```
-2014-01-15 17:05:42,105 INFO  &lt;CRDF-00011> : CUMULUS-RDF open for e-business.
+2014-01-15 17:05:42,105 INFO  <CRDF-00011> : CUMULUS-RDF open for e-business.
 ```
 
 ## Informational Messages (INFO and DEBUG levels)
