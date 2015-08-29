@@ -2,7 +2,9 @@
 
 Each message produced by CumulusRDF has the following format :
 
+```
 &lt;pre>&lt;DATE> &lt;PRIORITY> &lt;MESSAGE-ID> : &lt;MESSAGE>&lt;/pre>
+```
 
 Where :
 
