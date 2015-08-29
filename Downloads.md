@@ -1,8 +1,5 @@
-See also [out getting started page](GettingStarted.md) for instructions on how to use CumulusRDF.
-
-# Latest Stable Release
-
-See also our [changelog](Changelog.md) wiki page.
+See also [our getting started page](GettingStarted.md) for instructions on how to use CumulusRDF.
+See also our [changelog](Changelog) wiki page.
 
 ## v1.0.1
   * March 11th 2014: [CumulusRDF v1.0.1 CLI jar](https://cumulusrdf.googlecode.com/svn/wiki/downloads/cumulusrdf-1.0.1.jar)
