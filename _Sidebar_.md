@@ -1,5 +1,5 @@
 [1. Home] (Home)  
-[2. Downloadsd](Downloads)     
+[2. Download](Downloads)     
 [3. Getting Started](GettingStarted)     
 [4. Current Features](CurrentFeatures)   
 [5. Use Cases](Projects)    
