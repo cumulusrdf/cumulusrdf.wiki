@@ -11,6 +11,7 @@
 &nbsp;&nbsp;[7.1 Getting Involved](HowToContribute)       
 &nbsp;&nbsp;&nbsp;&nbsp;[7.1.1 Configuring the IDE](Eclipse)     
 &nbsp;&nbsp;&nbsp;&nbsp;[7.1.2 Coding Conventions](CodingConventions)       
+&nbsp;&nbsp;&nbsp;&nbsp;[7.1.2 Project Layout](ProjectLayout)       
 &nbsp;&nbsp;[7.2 Data Model](DataModel)    
 &nbsp;&nbsp;[7.3 Continuous Integration](ContinuousIntegration)       
 [8. Support](Support)      
