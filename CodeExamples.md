@@ -1,7 +1,3 @@
-# Code Examples
-
-## Using CumulusRDF as [Sesame](http://www.openrdf.org/) Sail
-
 CumulusRDF implements a Sesame Sail that can be used to access the RDF store. All the important features of a Sail are implemented, but transactions are not supported until now.
 
 ### Connecting to the store with Java/Sesame
