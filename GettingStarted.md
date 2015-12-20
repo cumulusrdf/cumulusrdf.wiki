@@ -2,15 +2,48 @@
 
 If you just want to try CumulusRDF - **without setting up a Cassandra server and/or servlet container** - you can run CumulusRDF with an embedded Cassandra and Tomcat server. Note, for this, you need to have [Maven](http://maven.apache.org/) installed at your system.
 
-  * First check the latest code from our trunk in the [SVN](http://code.google.com/p/cumulusrdf/source/checkout).
-  * Go to the root of CumulusRDF and run (e.g., via command line)
+  * First open a shell, then clone the [master branch] (https://github.com/cumulusrdf/cumulusrdf.git).
 ```
-mvn clean cassandra:stop cassandra:start tomcat7:run 
+> cd /tmp
+> git clone https://github.com/cumulusrdf/cumulusrdf.git cumulusrdf
 ```
-  * CumulusRDF is running at
+  * The run a build with one the available profiles:
+     * **cassandra12x-hector-full-tp-index**: Cassandra 1.2.x
+     * **cassandra2x-cql-full-tp-index**: Cassandra 2.x
 ```
-http://localhost:9090/cumulus 
+> mvn -DskipTests clean install -Pcassandra2x-cql-full-tp-index
+
+[INFO] Scanning for projects...
+[INFO] --------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] CumulusRDF: Top Level Project
+[INFO] CumulusRDF: Framework
+[INFO] CumulusRDF: Test Framework
+[INFO] CumulusRDF: Pluggable Storages
+[INFO] CumulusRDF: Cassandra 1.2.x (using Hector)
+[INFO] CumulusRDF: Cassandra 2.x (using CQL)
+[INFO] CumulusRDF: Core module
+[INFO] CumulusRDF: Web module
+[INFO] CumulusRDF: Standalone c/s module
+[INFO] CumulusRDF: Integration tests module
+...
+[INFO] -----------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] -----------------------------------------
+[INFO] Total time: 9.520s
+[INFO] Finished at: Sun Dec 20 09:18:31 CET 2015
+[INFO] Final Memory: 28M/202M
+[INFO] -----------------------------------------
 ```
+The -DskipTests is because a)some integration tests are failing b)the integration test suite takes a lot of time.   
+At this point you can start CumulusRDF with the following steps:
+
+```
+> cd cumulusrdf-web-module
+> mvn farsandra:start tomcat7:run -Pcassandra2x-cql-full-tp-index
+```
+When everything is started you can use CumulusRDF programmatically, by means of its Client API, or through the HTTP endpoint ([Admin console](http://localhost:9090/cumulus) or [SPARQL endpoint](http://127.0.0.1:9090/cumulus/sparql?query=)  
 
 # Requirements for a Production/Development Environment
 
@@ -19,8 +52,6 @@ Since CumulusRDF uses [Apache Cassandra](http://cassandra.apache.org/) as storag
 For details on how to deploy Cassandra, please see:
   * http://cassandra.apache.org/
   * http://www.datastax.com/
-
-**Important: CumulusRDF does currently not work with Cassandra 2.x (this support will soon be added - see [roadmap](Roadmap.md) page). CumulusRDF has been tested with Cassandra 1.2.x and 1.1.x. The recommended version is: Cassandra 1.2.x.**
 
 # Deployment
 
@@ -35,34 +66,9 @@ Further, you may also use [user interfaces](UserInterface.md) to browse/query/mo
 
 # Development
 
-You can checkout the source using [SVN](http://code.google.com/p/cumulusrdf/source/checkout) or use maven for dependency management:
-
-```
-  <repositories>
-    <repository>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
-      <id>cumulusrdf-repo</id>
-      <url>http://cumulusrdf.googlecode.com/svn/repository</url>
-    </repository>
-  </repositories>
-
-  <dependencies>
-    <dependency>
-      <groupId>edu.kit.aifb</groupId>
-      <artifactId>cumulusrdf</artifactId>
-      <version>1.0.1</version>
-      <scope>compile</scope>
-    </dependency>
-  </dependencies>
-```
+You can fork this repository and contribute with pull requests. Any contribution is warmly welcome.
 
 See the [code examples](http://code.google.com/p/cumulusrdf/wiki/CodeExamples) for how to use CumulusRDF with [Sesame](http://www.openrdf.org/) or directly operating on the store.
-
-# Command Line Interface
-
-There are a number of command line interfaces, see [CLI](CLI.md) page. For this, you will need to download the [cumulusRDF CLI jar](Downloads.md).
 
 # Help
 
